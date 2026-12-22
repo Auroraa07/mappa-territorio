@@ -4,7 +4,7 @@ README.md
 Progetto del corso **Git & GitHub Essentials**.
 
 ## Il mio tema
-Luoghi dove studiare a Treviso e Pordenone
+Luoghi dove studiare a Treviso e Pordenone triesteeeeeee
 
 ## Dati che raccolgo
 - nome e categoria
